@@ -1,0 +1,2 @@
+Even thought I have read this a few times, I go back to it periodically to review. I am referring to the Medium article. Actually Medium is full of all kinds of cool stuff. 
+I have not turned one of these in using the wiki. Is this right?
