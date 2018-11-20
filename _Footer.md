@@ -1,0 +1,1 @@
+My best understanding of linked lists is to think of each node as a singular island in chain of islands that form a country. so uhh basically linked lists are Japan. If i want to get from HongSu to Kuysu I need to know what island I am on (current) and what my next island is. and so on and so forth. 
